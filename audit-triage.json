@@ -1,1 +1,6 @@
-{}
+{
+	"PKSA-m2sm-vwsc-j9wy": {
+		"reason": "guzzlehttp/guzzle is a direct requirement of MediaWiki core, which pins the version (7.18.0 on 1.43.14); the fix (7.19.1) needs a MediaWiki release. The advisory concerns a Proxy request header that is used as the HTTP proxy on CLI application servers (e.g. php -S). The image runs MediaWiki under Apache, so this setup is not affected. Check for a MediaWiki 1.43 release with guzzle 7.19.1 or later.",
+		"review": "2027-01-15"
+	}
+}
