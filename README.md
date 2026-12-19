@@ -12,7 +12,7 @@ Dockerized MediaWiki build on top of docker-mediawiki-base images in the style o
 <!-- versions:start -->
 | MediaWiki | PHP | Composer | Node.js | npm | MariaDB client | Xdebug | docker-mediawiki-tools |
 |---|---|---|---|---|---|---|---|
-| 1.47.1 | 8.5.13 (default) | 2.11.3 | 24.24.0 | 11.21.3 | 1:11.8.9+ds-0+deb13u1 | 3.5.3 | 5.5.0 |
+| 1.47.1 | 8.5.14 (default) | 2.11.4 | 24.24.0 | 11.21.3 | 1:11.8.9+ds-0+deb13u1 | 3.5.3 | 5.6.2 |
 | 1.46.5 | 8.5.14 | 2.11.4 | 24.24.0 | 11.21.3 | 1:11.8.9+ds-0+deb13u1 | 3.5.3 | 5.6.2 |
 | 1.46.5 | 8.4.29 (default) | 2.11.4 | 24.24.0 | 11.21.3 | 1:11.8.9+ds-0+deb13u1 | 3.5.3 | 5.6.2 |
 | 1.43.14 | 8.3.38 (default) | 2.11.4 | 24.24.0 | 11.21.3 | 1:11.8.9+ds-0+deb13u1 | 3.5.3 | 5.6.2 |
