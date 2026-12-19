@@ -2,5 +2,17 @@
 	"PKSA-m2sm-vwsc-j9wy": {
 		"reason": "guzzlehttp/guzzle is a direct requirement of MediaWiki core, which pins the version (7.18.0 on 1.43.14); the fix (7.19.1) needs a MediaWiki release. The advisory concerns a Proxy request header that is used as the HTTP proxy on CLI application servers (e.g. php -S). The image runs MediaWiki under Apache, so this setup is not affected. Check for a MediaWiki 1.43 release with guzzle 7.19.1 or later.",
 		"review": "2027-01-15"
+	},
+	"PKSA-1ppf-wnsj-s4hr": {
+		"reason": "symfony/mime is pinned by MediaWiki core (7.4.24 on 1.47.1); the fix (7.4.27, released 2026-12-16) needs a MediaWiki release. The advisory is a denial of service (CPU or memory) when MIME parses or renders crafted email headers or display names. MediaWiki only sends outgoing mail through this library and does not parse untrusted inbound mail; the impact is limited to a single request. Check for a MediaWiki 1.47 release with symfony/mime 7.4.27 or later.",
+		"review": "2027-01-15"
+	},
+	"PKSA-97vq-1md9-z7p4": {
+		"reason": "symfony/mime is pinned by MediaWiki core (7.4.24 on 1.47.1); the fix (7.4.27, released 2026-12-16) needs a MediaWiki release. The advisory is a denial of service (CPU or memory) when MIME parses or renders crafted email headers or display names. MediaWiki only sends outgoing mail through this library and does not parse untrusted inbound mail; the impact is limited to a single request. Check for a MediaWiki 1.47 release with symfony/mime 7.4.27 or later.",
+		"review": "2027-01-15"
+	},
+	"PKSA-yccg-mxty-vx8r": {
+		"reason": "symfony/mime is pinned by MediaWiki core (7.4.24 on 1.47.1); the fix (7.4.27, released 2026-12-16) needs a MediaWiki release. The advisory is a denial of service (CPU or memory) when MIME parses or renders crafted email headers or display names. MediaWiki only sends outgoing mail through this library and does not parse untrusted inbound mail; the impact is limited to a single request. Check for a MediaWiki 1.47 release with symfony/mime 7.4.27 or later.",
+		"review": "2027-01-15"
 	}
 }
